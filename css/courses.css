@@ -1,0 +1,144 @@
+.courses-page {
+    margin: 100px auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #E4E4E7;
+    margin-bottom: 100px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.page-header p {
+    max-width: 500px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Course Card */
+
+.course-card2 {
+    background: #fff;
+    margin-top: 50px;
+    padding: 50px;
+    border-radius: 12px;
+    /* margin-bottom: 50px; */
+}
+
+.course-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.course-info h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.course-info p {
+    max-width: 600px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.view-btn {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.course-images {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.course-images img {
+    width: 33.3333%;
+    /* height: 200px;
+    object-fit: cover;
+    border-radius: 10px; */
+}
+
+.course-tags {
+    display: flex;
+    gap: 10px;
+}
+
+.course-tags span {
+    padding: 6px 16px;
+    background: #f1f1f1;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Curriculum */
+
+.curriculum-box {
+    margin-top: 50px;
+    /* padding-top: 25px; */
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    /* padding: 30px; */
+}
+
+.curriculum-box h3 {
+    font-size: 22px;
+    padding: 30px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.curriculum-list {
+    display: flex;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+    padding: 30px;
+}
+
+.curriculum-list .item {
+    width: 100%;
+    text-align: center;
+    border-left: 1px solid #e5e5e5;
+    border-right: 1px solid #e5e5e5;
+}
+
+.curriculum-list .item:first-child {
+    border-left: none
+}
+
+.curriculum-list .item:last-child {
+    border-right: none;
+}
+
+.curriculum-list h4 {
+    font-size: 50px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.curriculum-list p {
+    font-size: 18px;
+    margin-top: 8px;
+    color: #555;
+}
+
+.author {
+    text-align: right;
+    color: #777;
+    margin-top: 15px;
+}

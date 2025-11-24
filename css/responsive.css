@@ -1,0 +1,397 @@
+@media only screen and (max-width: 1620px) {
+    .container {
+        max-width: 1280px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-heading {
+        font-size: 28px;
+    }
+
+    .section-header h2 {
+        font-size: 38px;
+    }
+
+    .benefit-number {
+        font-size: 60px;
+    }
+
+    .benefit-card h3 {
+        font-size: 20px;
+    }
+
+    .course-instructor {
+        font-size: 16px;
+    }
+
+    .course-meta span {
+        font-size: 14px;
+    }
+
+    .course-card h3 {
+        font-size: 20px;
+    }
+
+    .courses-grid {
+        gap: 20px;
+    }
+
+    .testimonials-grid {
+        gap: 20px;
+    }
+
+}
+
+@media only screen and (max-width: 1100px) {
+    .curriculum-sections {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-top,
+    .footer-two-part {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-contact {
+        margin-bottom: 0;
+    }
+
+    .footer-top {
+        padding-bottom: 20px;
+    }
+
+    .footer-bottom {
+        padding-top: 20px;
+    }
+
+    .curriculum-list h4 {
+        font-size: 40px;
+    }
+
+    .curriculum-list p {
+        font-size: 16px;
+    }
+
+    .course-card2 {
+        padding: 40px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .curriculum-sections {
+        margin-bottom: 40px;
+    }
+
+    .section-box {
+        padding: 30px;
+    }
+
+    .lesson-card {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .lesson-card p {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .course-card2 {
+        padding: 24px;
+    }
+
+    .curriculum-list p {
+        font-size: 14px;
+    }
+
+    .curriculum-list h4 {
+        font-size: 30px;
+    }
+
+    .brands {
+        flex-wrap: wrap;
+    }
+
+    .brands-divs {
+        width: auto;
+        border: none;
+    }
+
+    .flex-nav {
+        display: none;
+    }
+
+    .burger-menu-icon {
+        display: initial;
+        margin-left: 25px;
+        cursor: pointer;
+    }
+
+    .hero h1 {
+        font-size: 16px;
+        margin: auto;
+        margin-left: 10px;
+    }
+
+    .thinking-lines {
+        top: -19px;
+        left: -13px;
+    }
+
+    .hero-heading {
+        font-size: 24px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 60px 16px;
+    }
+
+    .video-section {
+        padding: 30px 0 50px 0;
+    }
+
+    .section-header {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .benefit-number {
+        font-size: 50px;
+    }
+
+    .benefit-card {
+        padding: 30px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sc-arrow-icon {
+        padding: 15px;
+    }
+
+    .benefit-card p {
+        font-size: 14px;
+    }
+
+    .course-card {
+        padding: 24px 24px 70px 24px;
+    }
+
+    .course-card h3 {
+        font-size: 16px;
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .course-meta {
+        flex-wrap: wrap;
+    }
+
+    .course-card button {
+        width: calc(100% - 48px);
+        bottom: 24px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+
+    .testimonial-card {
+        padding: 30px;
+    }
+
+    .testimonial-card p {
+        font-size: 14px;
+    }
+
+    .btn-link {
+        font-size: 16px;
+        padding: 14px 15px;
+        margin-top: 10px;
+    }
+
+    .testimonial-author {
+        gap: 5px;
+    }
+
+    .pricing-cards {
+
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .price {
+        font-size: 50px;
+    }
+
+    .spliting-cards,
+    .pricing-card {
+        padding: 20px;
+    }
+
+    .faq-item {
+        padding: 24px;
+    }
+
+    .faq-header {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .faq-question {
+        gap: 10px;
+    }
+
+    .faq-toggle {
+        padding: 10px;
+    }
+
+    .faq-answer p,
+    .faq-link span:first-child {
+        font-size: 14px;
+    }
+
+    .faq-link {
+        padding: 20px;
+    }
+
+    .faq-intro h2 {
+        font-size: 28px;
+    }
+
+
+    .footer-mobile {
+        display: none;
+    }
+
+    .footer-desktop {
+        display: block;
+    }
+
+
+
+    .footer-left {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-middle {
+        display: flex;
+        gap: 60px;
+    }
+
+    .footer-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+    .footer-bottom p {
+        color: #59595A;
+        font-size: 14px;
+    }
+
+    .footer-desktop .footer-contact {
+        margin-bottom: 0;
+    }
+
+    .footer-desktop .footer-nav {
+        margin-bottom: 0;
+    }
+
+    .footer-desktop .footer-social {
+        margin-bottom: 0;
+    }
+
+    .footer-desktop .social-icons {
+        flex-direction: row;
+    }
+
+    .footer {
+        padding: 40px 0 20px;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-contact {
+        gap: 20px;
+    }
+
+    .contact-item {
+        font-size: 14px;
+    }
+
+    .footer-nav-column h3 {
+        font-size: 16px;
+    }
+
+    .footer-nav-column ul li a {
+        font-size: 14px;
+    }
+
+    .footer-social h3 {
+        font-size: 16px;
+    }
+
+    .social-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+    }
+
+    .course-top {
+        flex-direction: column;
+    }
+
+    .curriculum-list {
+        flex-direction: column;
+        padding: 24px;
+        /* gap: 24px; */
+    }
+
+    .curriculum-box h3 {
+        padding: 14px 20px;
+    }
+
+    .curriculum-list .item {
+        text-align: start;
+        border-top: 1px solid #e5e5e5;
+        border-bottom: 1px solid #e5e5e5;
+        padding-bottom: 24px;
+        padding-top: 24px;
+        border-left: none;
+        border-right: none;
+    }
+
+    .curriculum-list .item:first-child {
+        border-top: none;
+        padding-top: 0;
+    }
+
+    .curriculum-list .item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+}

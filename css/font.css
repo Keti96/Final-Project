@@ -1,0 +1,22 @@
+@font-face {
+    font-family: VietnamMedium;
+    src: url(../fonts/BeVietnamPro-Medium.ttf);
+    font-style: normal;
+}
+
+@font-face {
+    font-family: VietnamRegular;
+    src: url(../fonts/BeVietnamPro-Regular.ttf);
+    font-style: normal;
+}
+@font-face {
+    font-family: VietnamBold;
+    src: url(../fonts/BeVietnamPro-Bold.ttf);
+    font-style: normal;
+}
+
+@font-face {
+    font-family: VietnamSemiBold;
+    src: url(../fonts/BeVietnamPro-SemiBold.ttf);
+    font-style: normal;
+}
